@@ -5,24 +5,24 @@ body {
     color: gold;
     font-family: sans-serif;
     font-size: 20px;
+}
 
-    h1{
+h1{
         max-width: 700px;
         margin: 0 200px;
         color: red;
         font-size: 30px;
-    }
+}
 
-    .highlights{
+.highlights{
         font-size: 18px;
         color: aquamarine;
-    }
+}
 
-    a{
+a{
         color: tomato;
-    }
+}
 
-    img{
+img{
         max-width: 700px;
-    }
 }
