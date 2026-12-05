@@ -17,4 +17,8 @@ body {
         font-size: 18px;
         color: aquamarine;
     }
+
+    a{
+        color: tomato;
+    }
 }
