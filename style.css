@@ -5,4 +5,11 @@ body {
     color: gold;
     font-family: sans-serif;
     font-size: 20px;
+
+    h1{
+        max-width: 700px;
+        margin: 0 auto;
+        color: red;
+        font-size: 30px;
+    }
 }
