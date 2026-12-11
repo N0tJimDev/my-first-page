@@ -26,6 +26,8 @@ h1{
 .highlights{
         font-size: 18px;
         color: aquamarine;
+        padding: 20x;
+        border: 3px dashed black;
 }
 
 a{
